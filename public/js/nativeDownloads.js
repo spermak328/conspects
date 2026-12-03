@@ -19,7 +19,14 @@ async function exists(path) {
 async function remove(path) {
   if (await exists(path)) await Filesystem.rmdir({ path, directory: Directory.Data, recursive: true });
 }
-async function mkdir(path) { await Filesystem.mkdir({ path, directory: Directory.Data, recursive: true }); }
+async function mkdir(path) {
+  try { await Filesystem.mkdir({ path, directory: Directory.Data, recursive: true }); }
+  catch (error) {
+    const existing = await exists(path);
+    if (existing?.type === 'directory') return;
+    throw error;
+  }
+}
 async function move(from, to) { await Filesystem.rename({ from, to, directory: Directory.Data, toDirectory: Directory.Data }); }
 async function readText(path) {
   const result = await Filesystem.readFile({ path, directory: Directory.Data, encoding: Encoding.UTF8 });
