@@ -1,0 +1,7 @@
+.global-search{min-width:0}.global-search input{width:100%;min-width:0}.continue-action{width:auto;height:auto;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font-size:10px;font-weight:650;white-space:nowrap}.theme-dark .hero-welcome{border-color:#394538;background:#252e25}.theme-dark .hero-copy .page-kicker,.theme-dark .hero-copy p{color:#acb9a2}.theme-dark .hero-copy h1{color:#eef2e9}.theme-dark .hero-orbit,.theme-dark .hero-orbit:before,.theme-dark .hero-orbit:after{border-color:#4b5948}.theme-dark .subject-card .subject-emblem{filter:brightness(.8)}.reader-back{width:auto;min-width:52px;padding:0 9px;font-size:11px;font-weight:620}.reader-frame{background:#fff}.app-shell[hidden]{display:none!important}@media(max-width:680px){.reader-back{height:33px}.continue-card{grid-template-columns:54px minmax(0,1fr) auto}}
+
+/* Preserve comfortable text sizes for secondary labels and controls. */
+.global-search input,.section-title p,.note-description,.subject-card p,.catalog-row-meta,.setting-copy span,.reader-head small,.download-state,.note-detail,.note-card-bottom,.sidebar-note small,.subject-card .subject-total,.nav-count,.mobile-nav small{font-size:max(12px,1em)}
+.note-subject,.note-card .note-subject,.page-kicker,.subject-card h3,.sidebar-label,.sidebar-note b,.setting-copy strong{font-size:max(12px,1em)}
+.note-card .note-title,.catalog-row .note-title,.subject-card h3{font-size:max(14px,1em)}
+.theme-dark .settings-card,.theme-dark .catalog-row,.theme-dark .subject-card,.theme-dark .continue-card{border-color:var(--line)}

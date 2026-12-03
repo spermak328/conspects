@@ -1,0 +1,12 @@
+{
+  "appId": "com.studynotes.offline",
+  "appName": "Study Notes",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "LIGHT"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+node_modules/
+.npm-cache/
+downloads/
+dist/
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+android/key.properties
+
+# Build outputs and logs
+*.apk
+*.aab
+*.log
